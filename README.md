@@ -62,7 +62,6 @@ I value reproducible evidence, clear technical writing, and security findings th
 ## Connect
 
 - **LinkedIn:** [Fahad Adeel](https://www.linkedin.com/in/fahad-a-845013279)
-- **GitHub:** [@FAHAD-s3do](https://github.com/FAHAD-s3do)
 
 ---
 
